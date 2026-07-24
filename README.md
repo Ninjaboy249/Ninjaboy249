@@ -128,12 +128,6 @@ My operating principles are simple: solve the real problem, design for humans, a
   <img src="https://github-profile-trophy.vercel.app/?username=Ninjaboy249&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%" alt="GitHub trophies" />
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ninjaboy249/Ninjaboy249/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ninjaboy249/Ninjaboy249/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Ninjaboy249/Ninjaboy249/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
 <!-- Keep achievements factual. Replace 00 values with verified metrics. -->
 <img src="./assets/achievements.svg" width="100%" alt="Achievement counters" />
 
