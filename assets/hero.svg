@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Shivam Roy, Agentic AI Engineer</title><desc id="desc">Animated cyberpunk AI operating system hero banner</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".5" stop-color="#0b1730"/><stop offset="1" stop-color="#11051f"/></linearGradient>
+ <linearGradient id="neon"><stop stop-color="#00e5ff"><animate attributeName="stop-color" values="#00e5ff;#9d4edd;#ff3d81;#00e5ff" dur="7s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#9d4edd"><animate attributeName="stop-color" values="#9d4edd;#ff3d81;#00e5ff;#9d4edd" dur="7s" repeatCount="indefinite"/></stop></linearGradient>
+ <radialGradient id="avatar"><stop stop-color="#193761"/><stop offset="1" stop-color="#07111f"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#4bcaff" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="24" fill="url(#bg)"/><rect width="1200" height="390" rx="24" fill="url(#grid)"/>
+<circle cx="1030" cy="76" r="220" fill="#9d4edd" opacity=".08"><animate attributeName="r" values="190;230;190" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="170" cy="390" r="260" fill="#00e5ff" opacity=".06"><animate attributeName="r" values="240;280;240" dur="9s" repeatCount="indefinite"/></circle>
+<rect x="44" y="38" width="1112" height="314" rx="22" fill="#ffffff" fill-opacity=".035" stroke="url(#neon)" stroke-opacity=".6"/>
+<g transform="translate(860 78)"><circle cx="110" cy="110" r="92" fill="url(#avatar)" stroke="url(#neon)" stroke-width="3" filter="url(#glow)"/><circle cx="110" cy="89" r="34" fill="#c6d4f0" opacity=".9"/><path d="M48 178c11-46 34-64 62-64s51 18 62 64" fill="#c6d4f0" opacity=".9"/><circle cx="110" cy="110" r="105" fill="none" stroke="#00e5ff" stroke-dasharray="8 16" opacity=".7"><animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="18s" repeatCount="indefinite"/></circle><text x="110" y="240" fill="#64ffda" font-family="monospace" text-anchor="middle" font-size="13">OPERATOR // ONLINE</text></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="88" y="105" fill="#64ffda" font-family="monospace" font-size="14" letter-spacing="4">AI//OS  •  IDENTITY CORE</text><text x="82" y="190" fill="url(#neon)" font-size="70" font-weight="800" filter="url(#glow)">SHIVAM ROY</text><text x="88" y="234" fill="#eaf2ff" font-size="25" letter-spacing="7">AGENTIC AI ENGINEER</text><text x="88" y="280" fill="#8fa7c7" font-family="monospace" font-size="17">Building intelligent systems that solve real problems</text><rect x="88" y="308" width="520" height="2" fill="url(#neon)"><animate attributeName="width" values="40;520;40" dur="5s" repeatCount="indefinite"/></rect></g>
+<g fill="#00e5ff"><circle cx="66" cy="60" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="1.4s" repeatCount="indefinite"/></circle><circle cx="1134" cy="330" r="3"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle></g>
+</svg>
